@@ -146,7 +146,7 @@ function mapRawItem(
       ? `${TMDB_IMAGE_BASE}/w342${raw.poster_path}`
       : null,
     backdropUrl: raw.backdrop_path
-      ? `${TMDB_IMAGE_BASE}/w780${raw.backdrop_path}`
+      ? `${TMDB_IMAGE_BASE}/w1280${raw.backdrop_path}`
       : null,
     genres,
     director: null,
@@ -162,14 +162,21 @@ async function tmdbFetch<T>(
   const apiKey = getApiKey();
   if (!apiKey) return null;
 
+  const isBearerToken = apiKey.length > 40 || apiKey.includes('.');
   const search = new URLSearchParams({
-    api_key: apiKey,
+    ...(isBearerToken ? {} : {api_key: apiKey}),
     language: 'en-US',
     ...params,
   });
 
   try {
     const res = await fetch(`${TMDB_BASE_URL}${path}?${search.toString()}`, {
+      headers: isBearerToken
+        ? {
+            Authorization: `Bearer ${apiKey}`,
+            Accept: 'application/json',
+          }
+        : {Accept: 'application/json'},
       next: {revalidate: revalidateSeconds},
     });
     if (!res.ok) return null;
@@ -272,6 +279,10 @@ export async function getNew2026Releases(limit = 6): Promise<TmdbTitle[]> {
 
 export async function getPopularTvSeries(limit = 6): Promise<TmdbTitle[]> {
   return fetchAndEnrichList('/tv/popular', 'tv', {}, limit);
+}
+
+export async function getTopRatedMovies(limit = 7): Promise<TmdbTitle[]> {
+  return fetchAndEnrichList('/movie/top_rated', 'movie', {}, limit);
 }
 
 export async function searchTmdbTitles(

@@ -2,7 +2,7 @@ import type {Metadata, Viewport} from 'next';
 import {FAQ_ITEMS, SITE_CONFIG} from '@/lib/site-config';
 import './globals.css';
 
-const pageTitle = `${SITE_CONFIG.brandName} - Watch Movies & TV Shows Online`;
+const pageTitle = `${SITE_CONFIG.brandName} - Watch Movies & TV Shows Online Ad-Free`;
 const pageDescription = `Find good movies to watch at home, best recent movies to watch now, movie series, Bollywood picks, and where to watch movies in HD with ${SITE_CONFIG.brandName}.`;
 
 export const viewport: Viewport = {

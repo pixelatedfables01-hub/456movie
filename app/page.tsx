@@ -7,17 +7,20 @@ import TrendingShowcase from '@/components/TrendingShowcase';
 import {
   getNew2026Releases,
   getPopularTvSeries,
+  getTopRatedMovies,
   getTrendingDiscovery,
 } from '@/lib/tmdb';
 
 export const revalidate = 3600;
 
 export default async function HomePage() {
-  const [trendingMovies, releases2026, popularTv] = await Promise.all([
-    getTrendingDiscovery('movie', 6),
-    getNew2026Releases(6),
-    getPopularTvSeries(6),
-  ]);
+  const [trendingMovies, releases2026, popularTv, topRatedMovies] =
+    await Promise.all([
+      getTrendingDiscovery('movie', 7),
+      getNew2026Releases(7),
+      getPopularTvSeries(7),
+      getTopRatedMovies(7),
+    ]);
 
   return (
     <div className="min-h-screen bg-[#0A0C10] text-[#F8FAFC]">
@@ -28,6 +31,7 @@ export default async function HomePage() {
           trendingMovies={trendingMovies}
           releases2026={releases2026}
           popularTv={popularTv}
+          topRatedMovies={topRatedMovies}
         />
         <LongFormGuide />
         <FaqAccordion />
