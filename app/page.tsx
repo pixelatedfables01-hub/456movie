@@ -16,10 +16,10 @@ export const revalidate = 3600;
 export default async function HomePage() {
   const [trendingMovies, releases2026, popularTv, topRatedMovies] =
     await Promise.all([
-      getTrendingDiscovery('movie', 7),
-      getNew2026Releases(7),
-      getPopularTvSeries(7),
-      getTopRatedMovies(7),
+      getTrendingDiscovery('movie', 6),
+      getNew2026Releases(6),
+      getPopularTvSeries(6),
+      getTopRatedMovies(6),
     ]);
 
   return (

@@ -129,7 +129,7 @@ export default function LongFormGuide() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <p className="text-base leading-[1.8] text-slate-200 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-200">
               Modern viewers have access to more films and serialized television
               than at any point in cinema history, yet picking good movies to
               watch or deciding on the best movies to watch now on a Tuesday
@@ -138,7 +138,7 @@ export default function LongFormGuide() {
               fragmented search bars make finding movies to watch at home slower
               than it should be.
             </p>
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               {brand} exists to bring clarity back to entertainment discovery.
               Built as a fast, structured reference gateway for 2026 audiences,
               this guide helps you find the best recent movies to watch,
@@ -189,7 +189,7 @@ export default function LongFormGuide() {
 
         <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           <div className="lg:col-span-7 space-y-4">
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               {brand} is an online entertainment discovery and reference gateway
               created to help audiences research movies, television series,
               cast filmographies, release dates, and viewing formats from a
@@ -199,7 +199,7 @@ export default function LongFormGuide() {
               so you can evaluate what a title is about before deciding where to
               watch it.
             </p>
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               Understanding the distinction between an entertainment discovery
               database and a direct streaming host is essential for navigating
               the modern web safely. A streaming provider licenses broadcast or
@@ -211,7 +211,7 @@ export default function LongFormGuide() {
               indicators—so readers can research titles independently across the
               broader market.
             </p>
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               In short, {brand} functions as your editorial compass rather than
               a closed media vault. Whether you type quick discovery shortcuts
               like &ldquo;movies 2 watch&rdquo;, &ldquo;film 2 watch&rdquo;, or
@@ -227,7 +227,7 @@ export default function LongFormGuide() {
               <h3 className="font-display text-base font-semibold text-[#F8FAFC]">
                 Discovery &amp; Metadata Gateway
               </h3>
-              <p className="mt-2 text-sm leading-[1.7] text-slate-300 sm:text-justify">
+              <p className="mt-2 text-sm leading-[1.7] text-slate-300">
                 Organizes verified synopses, cast and director credits, genre
                 classifications, runtimes, and regional availability indicators
                 so you can compare titles cleanly in one place.
@@ -240,7 +240,7 @@ export default function LongFormGuide() {
               <h3 className="font-display text-base font-semibold text-[#F8FAFC]">
                 Authorized Streaming Providers
               </h3>
-              <p className="mt-2 text-sm leading-[1.7] text-slate-300 sm:text-justify">
+              <p className="mt-2 text-sm leading-[1.7] text-slate-300">
                 Hold territory-specific studio licenses to deliver encrypted
                 playback, subscription libraries, ad-supported streams, or
                 digital rentals directly to your viewing devices.
@@ -268,7 +268,7 @@ export default function LongFormGuide() {
 
         <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           <div className="lg:col-span-7">
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               Great viewing habits rely on variety. Relying solely on a single
               algorithmic home screen tends to trap audiences inside repetitive
               recommendations. Exploring the broader {brand} catalog index opens
@@ -393,7 +393,7 @@ export default function LongFormGuide() {
               <h3 className="font-display text-lg font-semibold text-[#F8FAFC]">
                 Action, Adventure, and Science Fiction
               </h3>
-              <p className="mt-3 text-sm sm:text-[15px] leading-[1.75] text-slate-300 sm:text-justify">
+              <p className="mt-3 text-sm sm:text-[15px] leading-[1.75] text-slate-300">
                 Built for kinetic energy and expansive world-building, this trio
                 offers movies to watch high on visual ambition, expedition
                 narratives, and speculative futures. Modern science fiction
@@ -413,7 +413,7 @@ export default function LongFormGuide() {
               <h3 className="font-display text-lg font-semibold text-[#F8FAFC]">
                 Comedy, Romance, and Family Entertainment
               </h3>
-              <p className="mt-3 text-sm sm:text-[15px] leading-[1.75] text-slate-300 sm:text-justify">
+              <p className="mt-3 text-sm sm:text-[15px] leading-[1.75] text-slate-300">
                 When you want fun movies to watch at home with warmth, sharp
                 dialogue, or shared laughter across generations, comedy and
                 romance offer dependable relief from heavier news cycles.
@@ -432,7 +432,7 @@ export default function LongFormGuide() {
               <h3 className="font-display text-lg font-semibold text-[#F8FAFC]">
                 Drama, Mystery, Horror, and Thrillers
               </h3>
-              <p className="mt-3 text-sm sm:text-[15px] leading-[1.75] text-slate-300 sm:text-justify">
+              <p className="mt-3 text-sm sm:text-[15px] leading-[1.75] text-slate-300">
                 For viewers drawn to tension, moral complexity, and atmospheric
                 craft, prestige dramas and investigative mysteries reward close
                 attention. Psychological thrillers and contemporary elevated
@@ -482,7 +482,7 @@ export default function LongFormGuide() {
                     {step.title}
                   </h3>
                 </div>
-                <p className="mt-2.5 text-sm sm:text-[15px] leading-[1.75] text-slate-300 sm:text-justify">
+                <p className="mt-2.5 text-sm sm:text-[15px] leading-[1.75] text-slate-300">
                   {step.detail}
                 </p>
               </div>
@@ -509,7 +509,7 @@ export default function LongFormGuide() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           <div className="lg:col-span-7 space-y-4">
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               One of the most frequent surprises for online viewers is learning
               that a film streaming in one country may be absent—or located on a
               completely different service—just across a border. That happens
@@ -518,7 +518,7 @@ export default function LongFormGuide() {
               Exclusive streaming windows, theatrical holdbacks, and local
               broadcast agreements all shape when and where a title appears.
             </p>
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               Reliable entertainment guides rely on structured catalog data,
               including TMDB metadata and regional watch-provider records, to
               answer where to watch movies accurately. Depending on your region,
@@ -528,7 +528,7 @@ export default function LongFormGuide() {
               watch free Bollywood movies online legally—or appear as a digital
               rental storefront option.
             </p>
-            <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="text-base leading-[1.8] text-slate-300">
               Keep in mind that licensing agreements expire and renew on
               predictable monthly cycles. A catalog film leaving one service at
               the end of the quarter often reappears on an authorized
@@ -615,7 +615,7 @@ export default function LongFormGuide() {
             <h3 className="font-display text-xl font-semibold text-[#F8FAFC]">
               HD Video, Subtitles, and Device Compatibility
             </h3>
-            <p className="mt-3 text-sm sm:text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="mt-3 text-sm sm:text-base leading-[1.8] text-slate-300">
               Whether you are checking movies HD options or 4K streams, online
               video generally scales across three core tiers: 720p HD, 1080p
               Full HD, and 4K Ultra HD with High Dynamic Range (HDR). Matching
@@ -631,7 +631,7 @@ export default function LongFormGuide() {
             <h3 className="font-display text-xl font-semibold text-[#F8FAFC]">
               Protect Your Privacy and Avoid Misleading Links
             </h3>
-            <p className="mt-3 text-sm sm:text-base leading-[1.8] text-slate-300 sm:text-justify">
+            <p className="mt-3 text-sm sm:text-base leading-[1.8] text-slate-300">
               Search results for popular movies frequently attract misleading
               redirects, deceptive download buttons, and clone domains designed
               to harvest personal credentials or push unwanted browser
@@ -756,14 +756,14 @@ export default function LongFormGuide() {
           </span>
         </div>
         <div className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
-          <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+          <p className="text-base leading-[1.8] text-slate-300">
             Finding great cinema and television does not require endless
             scrolling or guesswork. With {brand}, you gain a clear, reliable
             discovery starting point that organizes new releases, evergreen
             classics, global genres, regional availability context, and
             playback quality basics in one fast, distraction-free environment.
           </p>
-          <p className="text-base leading-[1.8] text-slate-300 sm:text-justify">
+          <p className="text-base leading-[1.8] text-slate-300">
             Pair thoughtful genre filtering with a prioritized four-tier
             watchlist and sound online safety habits, and every movie night
             becomes simpler to plan. Whether you are catching up on a

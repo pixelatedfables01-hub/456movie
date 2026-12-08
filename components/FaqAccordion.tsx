@@ -80,7 +80,7 @@ export default function FaqAccordion() {
                       transition={{duration: 0.16, ease: [0.16, 1, 0.3, 1]}}
                       className="border-t border-white/8 px-6 py-4 sm:py-5"
                     >
-                      <p className="text-sm sm:text-base leading-[1.8] text-slate-300 sm:text-justify">
+                      <p className="text-sm sm:text-base leading-[1.8] text-slate-300">
                         {item.answer}
                       </p>
                     </motion.div>

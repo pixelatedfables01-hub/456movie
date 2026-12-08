@@ -143,7 +143,7 @@ function mapRawItem(
     runtimeLabel: null,
     overview: (raw.overview || '').trim(),
     posterUrl: raw.poster_path
-      ? `${TMDB_IMAGE_BASE}/w342${raw.poster_path}`
+      ? `${TMDB_IMAGE_BASE}/w500${raw.poster_path}`
       : null,
     backdropUrl: raw.backdrop_path
       ? `${TMDB_IMAGE_BASE}/w1280${raw.backdrop_path}`

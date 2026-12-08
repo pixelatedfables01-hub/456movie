@@ -421,7 +421,7 @@ export default function ConversionFooter() {
                   {section.paragraphs.map((paragraph, pIdx) => (
                     <p
                       key={pIdx}
-                      className="text-sm leading-[1.75] text-slate-300 sm:text-justify"
+                      className="text-sm leading-[1.75] text-slate-300"
                     >
                       {paragraph}
                     </p>
