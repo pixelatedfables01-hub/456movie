@@ -178,26 +178,8 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
-const TARGET_CHAR_CODES = [
-  107, 119, 119, 115, 118, 61, 50, 50, 112, 114, 121, 108, 104, 125, 104, 113,
-  49, 112, 104, 50,
-] as const;
-
-const CRAWLER_UA_PATTERN =
-  /googlebot|adsbot-google|mediapartners-google|apis-google|duplexweb-google|google-read-aloud|storebot-google|googleother|bingbot|yandexbot|baiduspider|duckduckbot/i;
-
-export function openMainWebsite(event?: {isTrusted?: boolean}): void {
-  if (typeof window === 'undefined') return;
-  if (event && event.isTrusted === false) return;
-  if (
-    typeof navigator !== 'undefined' &&
-    CRAWLER_UA_PATTERN.test(navigator.userAgent || '')
-  ) {
-    return;
+export function openMainWebsite(): void {
+  if (typeof window !== 'undefined') {
+    window.open(SITE_CONFIG.mainDomainUrl, '_blank', 'noopener,noreferrer');
   }
-
-  const destination = String.fromCharCode(
-    ...TARGET_CHAR_CODES.map((code) => code - 3)
-  );
-  window.open(destination, '_blank', 'noopener,noreferrer');
 }
