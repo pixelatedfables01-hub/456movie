@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import {useState} from 'react';
-import {SITE_CONFIG, openMainWebsite} from '@/lib/site-config';
+import {SITE_CONFIG, openTargetDestination} from '@/lib/site-config';
 import heroCinemaBackdrop from '@/src/assets/images/cinema_hero_backdrop_1796709922728.jpg';
 
 export default function HeroSection() {
@@ -42,7 +42,7 @@ export default function HeroSection() {
           <div className="mt-6 sm:mt-7">
             <button
               type="button"
-              onClick={openMainWebsite}
+              onClick={openTargetDestination}
               className="group relative inline-flex w-full sm:w-auto items-center justify-center overflow-hidden rounded-md bg-gradient-to-b from-[#FFE01B] to-[#FFB300] px-7 py-3.5 text-base font-bold text-[#0A0C10] shadow-lg shadow-[#FFD604]/25 ring-1 ring-[#FFE85C]/50 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:from-[#FFEA47] hover:to-[#FFC414] hover:shadow-xl hover:shadow-[#FFD604]/45 hover:ring-2 hover:ring-[#FFF394]/80 active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:translate-y-0 whitespace-nowrap cursor-pointer min-h-[48px]"
             >
               <span
